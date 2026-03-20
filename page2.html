@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Pilates Machines | Everest Yoga and Pilates Institute</title>
+    <meta name="description" content="Discover professional-grade Pilates reformers, Caformers, and chairs manufactured by Everest Yoga and Pilates Institute in India. Built by educators, tested in our own studios.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Light Theme CSS -->
+    <link rel="stylesheet" href="styles2.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                Everest <span>Pilates</span>
+            </div>
+            <a href="#quote" class="btn btn-primary">Get Quote & Catalog</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- ====== HERO SECTION WITH VISIBLE VIDEO PLAYER ====== -->
+        <section id="hero" class="hero">
+            <div class="hero-bg-pattern"></div>
+            <div class="container hero-content text-center">
+                <div class="hero-main">
+                    <!-- TOP: Headline -->
+                    <div class="hero-header">
+                        <span class="eyebrow">Stop Overpaying for Imports</span>
+                        <h1>World-Class Pilates Machines.<br>Built in India.</h1>
+                    </div>
+
+                    <!-- CENTER: Visible Video Player (Replaces Text Area) -->
+                    <div class="hero-video-player">
+                        <div class="video-container" id="videoContainer">
+                            <video
+                                id="heroVideo"
+                                playsinline
+                                preload="metadata"
+                                poster="assets/hero.png">
+                                <source src="assets/hero-video.mp4" type="video/mp4">
+                            </video>
+                            <div class="video-play-overlay" id="videoPlayOverlay">
+                                <button class="video-play-btn" id="videoPlayBtn" aria-label="Play Video">
+                                    <svg width="28" height="28" viewBox="0 0 24 24" fill="white">
+                                        <polygon points="5,3 19,12 5,21"/>
+                                    </svg>
+                                </button>
+                                <span class="video-play-label">Watch Our Craftsmanship</span>
+                            </div>
+                        </div>
+                        <p class="video-caption">🎬 See how we build, test & teach on every machine</p>
+                    </div>
+
+                    <!-- BOTTOM: Buttons -->
+                    <div class="hero-actions">
+                        <div class="hero-cta">
+                            <a href="#quote" class="btn btn-primary btn-large">Claim Your Studio Pricing</a>
+                            <a href="#equipment" class="btn btn-outline btn-large">Explore Equipment</a>
+                        </div>
+                        <!-- Floating trust badges -->
+                        <div class="hero-badges">
+                            <div class="hero-badge">🏭 Direct Manufacturer</div>
+                            <div class="hero-badge">🧑‍🏫 Pilates Educators</div>
+                            <div class="hero-badge">🏋️ Used in Our Studios</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Scrolling Marquee 1 -->
+        <div class="marquee-container">
+            <div class="marquee-content">
+                <span>🚚 PAN-INDIA DELIVERY</span>
+                <span>⚙️ COMMERCIAL GRADE DURABILITY</span>
+                <span>🛡️ COMPREHENSIVE WARRANTY</span>
+                <span>🇮🇳 PROUDLY MADE IN INDIA</span>
+                <span>🪵 PREMIUM MAPLE WOOD</span>
+            </div>
+            <div class="marquee-content">
+                <span>🚚 PAN-INDIA DELIVERY</span>
+                <span>⚙️ COMMERCIAL GRADE DURABILITY</span>
+                <span>🛡️ COMPREHENSIVE WARRANTY</span>
+                <span>🇮🇳 PROUDLY MADE IN INDIA</span>
+                <span>🪵 PREMIUM MAPLE WOOD</span>
+            </div>
+        </div>
+
+        <!-- ====== THE "EXPERT-BUILT" STORY ====== -->
+        <section id="expert-built" class="expert-story section-padding">
+            <div class="container">
+                <div class="section-header text-center mb-4">
+                    <h2>The "Advantage" You Can't Buy From Traders</h2>
+                    <p class="subtitle">Most brands just import parts and assemble. We are different. We are the <strong>Practitioner-Manufacturer</strong>.</p>
+                </div>
+                <div class="story-grid">
+                    <div class="story-card">
+                        <div class="story-icon">1</div>
+                        <h3>Engineered by Educators</h3>
+                        <p>We don't just sell equipment; we teach Pilates daily. We know the exact biomechanics your clients need. Our machines are angled and tensioned to deliver the perfect mind-body connection.</p>
+                    </div>
+                    <div class="story-card">
+                        <div class="story-icon">2</div>
+                        <h3>Crafted Without Middlemen</h3>
+                        <p>Traders markup prices by 60%. As the direct manufacturer, we invest that 60% back into ultra-premium Maple wood, silent carriage rails, and precision tension springs.</p>
+                    </div>
+                    <div class="story-card">
+                        <div class="story-icon">3</div>
+                        <h3>Tested in Our Own Studios</h3>
+                        <p>Before any design reaches you, it survives 10,000+ hours of rigorous daily use in <em>Everest Pilates Studios</em>. If it isn't indestructible, we don't sell it.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ====== PRODUCT SHOWCASE ====== -->
+        <!--
+            📸 HOW TO ADD MORE PRODUCTS:
+            1. Add your product image to the 'assets/' folder (e.g., assets/my-new-machine.png)
+            2. Copy one of the <div class="product-card"> blocks below
+            3. Paste it inside the <div class="product-grid"> section
+            4. Update the <img src="...">, <h3>, <p>, and feature list
+            5. The grid will automatically rearrange to accommodate new cards
+
+            RECOMMENDED IMAGE SIZE: 800x600px or larger, landscape orientation
+            SUPPORTED FORMATS: .png, .jpg, .webp
+        -->
+        <section id="equipment" class="product-showcase section-padding bg-warm">
+            <div class="container">
+                <div class="section-header text-center mb-4">
+                    <h2>Masterpieces of Movement</h2>
+                    <p class="subtitle">Your clients judge your studio by your equipment. Give them an unforgettable, luxury glide.</p>
+                </div>
+
+                <div class="product-grid">
+                    <!-- Product 1: Caformer -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <!--
+                                🖼️ TO CHANGE THIS IMAGE:
+                                Replace 'assets/caformer.png' with your new image path
+                            -->
+                            <img src="assets/caformer.png" alt="3-in-1 Caformer Machine">
+                            <div class="material-tags">
+                                <span>Signature Maple</span>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3>The Ultimate 3-in-1 Caformer</h3>
+                            <p>Maximize your studio's ROI. This absolute space-saving powerhouse combines a full Cadillac, Reformer, and Mat into one breathtaking unit.</p>
+                            <ul class="feature-list">
+                                <li>Aesthetic dominance that wows high-ticket clients</li>
+                                <li>Zero-creak, lifetime-guaranteed joint stability</li>
+                                <li>Free custom logo engraving on 3+ orders</li>
+                            </ul>
+                            <a href="#quote" class="btn btn-outline mt-1">Check Availability & Pricing</a>
+                        </div>
+                    </div>
+
+                    <!-- Product 2: Foldable Reformer -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="assets/foldable.png" alt="Foldable Reformer Machine">
+                            <div class="material-tags">
+                                <span>Premium Oak</span>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3>The Pro-Foldable Reformer</h3>
+                            <p>Uncompromised commercial glide in a foldable design. Perfect for premium home gyms, boutique pop-ups, and multi-use studio floors.</p>
+                            <ul class="feature-list">
+                                <li>Folds in 15 seconds for vertical storage</li>
+                                <li>Retains 100% of the studio-grade smooth carriage pull</li>
+                                <li>Compact, sleek, and undeniably premium</li>
+                            </ul>
+                            <a href="#quote" class="btn btn-outline mt-1">Check Availability & Pricing</a>
+                        </div>
+                    </div>
+
+                    <!--
+                        ➕ ADD MORE PRODUCTS HERE:
+                        Copy the entire <div class="product-card">...</div> block above,
+                        paste it here, and update the image, title, description, and features.
+                    -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ====== ANATOMY OF A PERFECT REFORMER ====== -->
+        <section id="anatomy" class="anatomy-section section-padding">
+            <div class="container">
+                <div class="anatomy-grid">
+                    <div class="anatomy-content">
+                        <h2>Why Your Clients Will Feel The Difference</h2>
+                        <p class="subtitle mt-1 mb-2" style="margin-left:0;margin-right:0;">A cheap machine ruins the workout. Our engineering guarantees a fluid, whisper-quiet experience that keeps clients coming back.</p>
+
+                        <div class="anatomy-feature">
+                            <h4>Linear Precision Springs</h4>
+                            <p>We source military-grade springs that never lose tension. The resistance is buttery-smooth from the first inch of extension to the last.</p>
+                        </div>
+                        <div class="anatomy-feature mt-1">
+                            <h4>Whisper-Glide 8-Wheel System</h4>
+                            <p>Cheaper machines feel jerky and loud. Our proprietary carriage glides on polished aluminium rails, ensuring absolute silence in your studio.</p>
+                        </div>
+                        <div class="anatomy-feature mt-1">
+                            <h4>Generational Hardwood</h4>
+                            <p>Hand-polished Canadian Maple and European Oak. It doesn't just look like luxury furniture—it's sealed against sweat and moisture to last decades.</p>
+                        </div>
+                    </div>
+                    <div class="anatomy-image-wrapper">
+                        <!--
+                            🖼️ TO CHANGE THIS IMAGE:
+                            Replace 'assets/anatomy.png' with your new image path
+                        -->
+                        <img src="assets/anatomy.png" alt="Reformer Springs and Rails Anatomy" class="anatomy-img">
+                        <div class="hotspot hotspot-1"><span>Springs</span></div>
+                        <div class="hotspot hotspot-2"><span>Rails</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Scrolling Marquee 2 -->
+        <div class="marquee-container marquee-accent">
+            <div class="marquee-content">
+                <span>✦ TRUSTED BY 500+ STUDIOS</span>
+                <span>✦ 5-YEAR WOOD WARRANTY</span>
+                <span>✦ EXPERT EDUCATORS</span>
+                <span>✦ ZERO NOISE RAILS</span>
+                <span>✦ PRECISION SPRINGS</span>
+            </div>
+            <div class="marquee-content">
+                <span>✦ TRUSTED BY 500+ STUDIOS</span>
+                <span>✦ 5-YEAR WOOD WARRANTY</span>
+                <span>✦ EXPERT EDUCATORS</span>
+                <span>✦ ZERO NOISE RAILS</span>
+                <span>✦ PRECISION SPRINGS</span>
+            </div>
+        </div>
+
+        <!-- ====== TESTIMONIALS ====== -->
+        <section id="testimonials" class="testimonials section-padding bg-warm">
+            <div class="container text-center">
+                <h2>Trusted by Elite Studio Owners</h2>
+                <p class="subtitle mb-3">They refused to compromise on quality, but didn't want to pay exorbitant import taxes. Here's what they say.</p>
+                <div class="testimonial-grid">
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p>"I was about to order 5 machines from an Australian brand. Everest saved me almost 40% in costs, and honestly, the Maple wood finish is actually superior. The glide is flawless."</p>
+                        <hr class="separator">
+                        <p class="author">Neha S.<br><span>Pilates Studio Founder, Mumbai</span></p>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p>"If you know Pilates, you know cheap springs are a nightmare. Everest's tension calibration is spot-on. My high-net-worth clients noticed the premium upgrade immediately."</p>
+                        <hr class="separator">
+                        <p class="author">Rahul M.<br><span>Head Instructor & Lead Educator, Bangalore</span></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ====== LEAD GEN / FORM ====== -->
+        <section id="quote" class="lead-gen section-padding">
+            <div class="container">
+                <div class="lead-gen-card">
+                    <div class="lead-gen-text">
+                        <h2>Ready to Elevate Your Studio?</h2>
+                        <p>Due to our meticulous hand-crafting process, we only accept a limited number of orders per month. Don't let your competitors secure the best equipment before you do.</p>
+                        <div class="trust-indicators">
+                            <div class="trust-chip">✓ Free Consultation</div>
+                            <div class="trust-chip">✓ Studio Layout Planning</div>
+                            <div class="trust-chip">✓ VIP Bulk Pricing</div>
+                        </div>
+                    </div>
+                    <div class="lead-gen-form">
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <input type="text" id="name" placeholder="Your Full Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="tel" id="phone" placeholder="WhatsApp / Phone Number" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" placeholder="Email Address (Optional)">
+                            </div>
+                            <div class="form-group">
+                                <select id="interest" required>
+                                    <option value="" disabled selected>Select Your Requirement...</option>
+                                    <option value="single">I want a single Premium Machine</option>
+                                    <option value="studio">I am setting up a Full Studio</option>
+                                    <option value="custom">I want Custom Branding & Engraving</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-full" style="font-size: 1.05rem; padding: 1.1rem;">Claim My Pricing & Consultation</button>
+                            <p class="form-privacy">No commitment required. We respect your privacy.</p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ====== FAQ ====== -->
+        <section id="faq" class="faq-section section-padding">
+            <div class="container">
+                <div class="section-header text-center mb-4">
+                    <h2>Frequently Asked Questions</h2>
+                    <p class="subtitle">Real answers from people who build, teach on, and stake their reputation on these machines every single day.</p>
+                </div>
+                <div class="faq-accordion">
+                    <!-- FAQ 1: Manufacturer USP -->
+                    <div class="faq-item">
+                        <div class="faq-header">
+                            <h3>Are you actually the manufacturer, or just a reseller?</h3>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-content">
+                            <p>We are the <strong>direct manufacturer</strong>—every single machine is designed, engineered, and hand-assembled in our own production facility. There are zero middlemen, zero traders, and zero imported parts being slapped together. When you buy from us, you're buying from the people who actually built your machine with their own hands. That's why we can offer premium quality at 40-60% less than imported brands—because there's no one taking a cut between us and you.</p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 2: Educator USP -->
+                    <div class="faq-item">
+                        <div class="faq-header">
+                            <h3>Why does it matter that you're Pilates teachers, not just equipment sellers?</h3>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-content">
+                            <p>It matters <em>everything</em>. Most equipment companies have never taught a single Pilates class. They don't know the difference between a correctly angled footbar and one that causes knee strain. Our founders are <strong>certified Pilates educators</strong> who teach classes daily. Every spring tension, every carriage angle, every strap length on our machines is calibrated based on thousands of hours of real teaching experience—not guesswork from a factory floor. You're not buying from salespeople; you're buying from practitioners who obsess over biomechanics.</p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 3: Own Studio USP -->
+                    <div class="faq-item">
+                        <div class="faq-header">
+                            <h3>Do you actually use these machines in your own studios?</h3>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-content">
+                            <p><strong>Every single day.</strong> Our Everest Pilates Studios run 8+ classes daily on these exact machines. That's over 10,000 hours of real-world use before a design ever reaches our customers. Think about what that means: we're not selling you something we wouldn't use ourselves. If a spring feels off, if a carriage rail develops even a whisper of noise, we experience it first—and we fix it before you ever see it. Our studios are our testing lab, and your guarantee of quality.</p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 4: Material Quality -->
+                    <div class="faq-item">
+                        <div class="faq-header">
+                            <h3>What is the difference between Maple and Oak?</h3>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-content">
+                            <p>Maple offers a lighter, extremely smooth and dense finish, providing maximum tensile strength—it's the choice of most high-end international brands. Oak has a beautiful, prominent grain pattern with a slightly darker, warmer tone that gives your studio an ultra-luxurious feel. Both are commercial-grade hardwoods that will last decades. Because we're the manufacturer, we hand-select every plank of wood ourselves—something no reseller can promise you.</p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 5: Import Comparison -->
+                    <div class="faq-item">
+                        <div class="faq-header">
+                            <h3>How do your machines compare to $5,000+ imported reformers?</h3>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-content">
+                            <p>We've personally trained on Balanced Body, Stott, and Merrithew machines. Here's the honest truth: the glide quality, spring tension, and build integrity of our machines match or exceed those international brands. The difference is price—and that's because those brands ship from overseas, pay import duties, and go through 2-3 distributors before reaching you. Since <strong>we manufacture right here in India</strong> and <strong>test every machine in our own teaching studios</strong>, we eliminate those costs entirely. You get the same (or better) performance for a fraction of the price.</p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 6: Customization -->
+                    <div class="faq-item">
+                        <div class="faq-header">
+                            <h3>Can I get my studio's branding on the machines?</h3>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-content">
+                            <p>Absolutely. Because we're the manufacturer—not a reseller—we can engrave your studio logo, match custom upholstery colors, and even adjust dimensions to your specifications. Try asking an imported brand for that level of customization. On orders of 3+ machines, custom logo engraving is complimentary. Your studio, your brand, on every machine.</p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 7: Shipping -->
+                    <div class="faq-item">
+                        <div class="faq-header">
+                            <h3>Do you ship Pan-India?</h3>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-content">
+                            <p>Yes, we provide secure, insured shipping across all regions in India. Each machine is professionally crated to ensure zero transit damage. Installation support is provided virtually with video walkthroughs, and on-site installation is available for major metro cities. Because we understand what these machines need (we set up our own studios!), our packaging and installation guidance is second to none.</p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 8: Warranty -->
+                    <div class="faq-item">
+                        <div class="faq-header">
+                            <h3>What does the warranty cover?</h3>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-content">
+                            <p>We offer a <strong>5-year warranty</strong> on the wooden frame and rails, and a <strong>1-year warranty</strong> on all moving parts including springs, ropes, and leather upholstery. But here's why our warranty is different: because we're the manufacturer, replacement parts come directly from us—fast, affordable, and guaranteed to fit perfectly. No waiting months for overseas shipments. No "discontinued model" excuses. We built it, we stand behind it.</p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 9: Trust / Why Choose Us -->
+                    <div class="faq-item">
+                        <div class="faq-header">
+                            <h3>Why should I trust Everest over other Indian Pilates equipment brands?</h3>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-content">
+                            <p>Ask any other brand three simple questions: <em>"Do you teach Pilates? Do you manufacture your own machines? Do you use them in your own studio every day?"</em> We are the only brand in India that can answer <strong>yes to all three</strong>. We are not traders importing generic parts. We are not salespeople reading specifications off a sheet. We are <strong>Pilates educators who built a manufacturing unit because we couldn't find equipment good enough for our own students</strong>. That origin story is our promise to you—if it's not perfect enough for our students, it will never reach yours.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <div class="logo">Everest <span>Pilates</span></div>
+                <p class="mt-1">Premium Pilates equipment built by educators, for practitioners.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Showroom Location</h4>
+                <p>123 Luxury Fitness Avenue</p>
+                <p>Bandra West, Mumbai 400050</p>
+                <p>Open: Mon - Sat, 10am - 6pm</p>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact Us</h4>
+                <p>📞 +91 98765 43210</p>
+                <p>✉️ hello@everestpilates.in</p>
+                <p>📍 Made with ❤️ in India</p>
+            </div>
+        </div>
+        <div class="footer-bottom mt-2 pt-2 border-top">
+            <p>&copy; 2026 Everest Yoga and Pilates Institute. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Main JS -->
+    <script src="script2.js"></script>
+</body>
+</html>
